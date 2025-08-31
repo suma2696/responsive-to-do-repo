@@ -1,0 +1,82 @@
+h1{color: black;text-align: center;
+font-family:Verdana; border: 5px solid #000;border-radius:10px;text-shadow: 3px 3px 5px burlywood,
+  -3px -3px 5px red;
+}
+ h4{ font-style: bold;font-size: 25px; border-bottom: 2px dotted black;
+   }
+h2{text-align: left;
+color: mediumpurple ;
+text-decoration: underline;
+text-decoration-style: wavy;
+  }
+body{
+  margin: 0;
+  padding: 0;
+  display:flex ;
+  flex-direction: column;
+  align-items: center;
+  background-color: lavender;
+  }
+#add-task{background-color: royalblue;color: black;
+padding: 8px 12px;
+border-radius:5px;
+border:none;
+cursor: pointer;
+margin-left: 5px;
+}  
+  
+  
+
+h3{text-align: center;
+     color: peru;
+  }
+button{padding: 0 5px;
+       margin: 0 10px ;
+}
+
+input{ margin: 0 10px ;
+  }
+  
+  input:checked{border-radius:5px;
+      background: linear-gradient(to right, pink, violet);
+    }
+  li{list-style: none;
+    
+  } 
+  footer p{text-align: center;
+           margin:50 0px;
+
+}
+  
+  button{border-radius:50px;
+  border:none;
+  padding: 5px;
+  cursor: pointer;
+      }
+  button :hover{background-color: yellowgreen; transition: 0.5s;
+    border-color: yellowgreen;
+  }
+    hr{width: 100%;
+       height: 2px;
+       background-color  : black;
+    }
+
+.navbar ul{
+  list-style-type: none;
+  background-color: grey;
+  padding: 0px;
+  overflow: hidden;
+}
+
+.navbar a{
+  color: white;
+  text-decoration: none;
+  text-align:center;
+  padding:15px;
+  display:block;
+  }
+  
+  .navbar a:hover{background-color:black}
+  
+  
+.navbar li{ float: left;}
